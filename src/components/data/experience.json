@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "role": "Front-End Developer",
+    "organisation": "BCI New Media",
+    "startDate": "June, 2024",
+    "endDate": "Present",
+    "location": "Shera-e-Faisal",
+    "experiences": [
+      "Worked on developing responsive user interfaces",
+      "Collaborated on front-end development for client projects",
+      "Utilized ReactJS, HTML, CSS, and JavaScript to build dynamic websites"
+    ],
+    "imageSrc": "company/google.png"
+  },
+  {
+    "id": 2,
+    "role": "Full-Stack Developer",
+    "organisation": "Saylani",
+    "startDate": "Aug, 2021",
+    "endDate": "Aug, 2023",
+    "location": " Bhadarabad Head office",
+    "experiences": [
+      "Worked on full-stack web development projects",
+      "Utilized technologies like ReactJS, Node.js, Express, MongoDB",
+      "Built dynamic and scalable applications"
+    ],
+    "imageSrc": "company/microsoft.png"
+  }
+]
